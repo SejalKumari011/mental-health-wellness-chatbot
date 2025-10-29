@@ -1,0 +1,38 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hello", "Hi", "Hey there", "Good morning", "Good evening"],
+      "responses": ["Hello! How are you feeling today?", "Hi there! How can I support you today?"]
+    },
+    {
+      "tag": "sadness",
+      "patterns": ["I'm feeling sad", "I am depressed", "I feel lonely", "I'm unhappy"],
+      "responses": [
+        "I’m really sorry you’re feeling this way. Do you want to talk about what’s bothering you?",
+        "That sounds tough. Remember, it’s okay to feel sad sometimes."
+      ]
+    },
+    {
+      "tag": "anxiety",
+      "patterns": ["I'm anxious", "I have anxiety", "I'm feeling nervous", "I'm stressed"],
+      "responses": [
+        "Anxiety can be overwhelming. Try taking a deep breath — you’re not alone.",
+        "Would you like me to share some relaxation techniques that can help?"
+      ]
+    },
+    {
+      "tag": "motivation",
+      "patterns": ["I need motivation", "I'm feeling low", "I have no energy", "I want to give up"],
+      "responses": [
+        "You’ve made it through hard times before, and you can do it again.",
+        "Small steps still count as progress. Be proud of yourself for trying."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you later", "Take care"],
+      "responses": ["Take care of yourself! Remember, you’re never alone.", "Goodbye! Stay positive and kind to yourself."]
+    }
+  ]
+}
